@@ -21,8 +21,7 @@
 ---
 
 ## 📊 GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_ID&show_icons=true)
-
+[![KoichiroKawamura's GitHub stats](https://github-readme-stats.vercel.app/api?username=KoichiroKawamura)](https://github.com/KoichiroKawamura/github-readme-stats)
 ---
 
 ## 🔥 Most Used Languages
