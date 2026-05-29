@@ -28,15 +28,15 @@
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_ID&show_icons=true&theme=tokyonight">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_ID&layout=compact&theme=tokyonight">
+  <img src="https://github-readme-stats.vercel.app/api?username=KoichiroKawamura&show_icons=true&theme=tokyonight">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KoichiroKawamura&layout=compact&theme=tokyonight">
 </p>
 
 ---
 
 ## 🐍 Contribution Snake
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_ID/YOUR_ID/output/github-contribution-grid-snake.svg">
+  <img src="https://raw.githubusercontent.com/KoichiroKawamura/KoichiroKawamura/output/github-contribution-grid-snake.svg">
 </p>
 
 ---
